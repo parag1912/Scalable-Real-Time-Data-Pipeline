@@ -203,13 +203,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📞 Contact
 
-**Kartik Vadhawana**
-- Email: kartikvadhwana7@gmail.com
-- LinkedIn: [kartikvadhawana](https://linkedin.com/in/kartikvadhawana)
-- GitHub: [VKartik-3](https://github.com/VKartik-3)
-
----
 
 ⭐ **Star this repository if you found it helpful!**
